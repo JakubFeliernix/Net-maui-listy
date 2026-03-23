@@ -1,0 +1,17 @@
+﻿<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="listy_cz1.MainPage">
+    <ListView x:Name="Mojalista" Background="Transparent" SeparatorColor="Aqua" RowHeight="65" ItemSelected="wybranozlisty">
+
+        <ListView.ItemTemplate>
+            <DataTemplate>
+                <TextCell Text="{Binding Imie}"
+                           Detail="{Binding Nazwisko}"
+                          TextColor="DarkBlue">
+                    
+                </TextCell>
+            </DataTemplate>
+        </ListView.ItemTemplate>
+    </ListView>
+</ContentPage>
